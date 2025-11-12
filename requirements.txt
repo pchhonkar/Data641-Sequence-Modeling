@@ -1,0 +1,8 @@
+tensorflow-macos==2.16.1
+tensorflow-metal==1.1.0
+tensorflow-datasets==4.9.6
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm

@@ -1,0 +1,11 @@
+Factor,Model,Activation,Optimizer,SeqLen,Clip,Accuracy,F1_macro,Time_per_epoch_s,RunID
+Optimizer,LSTM,tanh,adam,50,False,0.79024,0.7896817500819326,12.338637272516886,LSTM_tanh_adam_L50_clip0
+Optimizer,LSTM,tanh,sgd,50,False,0.50288,0.3464823523942998,8.93886431058248,LSTM_tanh_sgd_L50_clip0
+Optimizer,LSTM,tanh,rmsprop,50,False,0.8088,0.8087965626210842,13.69317094484965,LSTM_tanh_rmsprop_L50_clip0
+SeqLen,LSTM,tanh,adam,25,False,0.74108,0.7395065155734595,10.875478982925417,LSTM_tanh_adam_L25_clip0
+SeqLen,LSTM,tanh,adam,100,False,0.83592,0.8358779847640996,16.25307234128316,LSTM_tanh_adam_L100_clip0
+Stability(clip),LSTM,tanh,adam,50,True,0.79388,0.793869195117922,13.056700309117636,LSTM_tanh_adam_L50_clip1
+Architecture,RNN,tanh,adam,50,False,0.74536,0.7420261674261747,1449.8630220095315,RNN_tanh_adam_L50_clip0
+Architecture,BiLSTM,tanh,adam,50,False,0.78084,0.7784566726861594,88.43866467475891,BiLSTM_tanh_adam_L50_clip0
+Activation,LSTM,sigmoid,adam,50,False,0.80444,0.8043785751856025,2176.6359390417733,LSTM_sigmoid_adam_L50_clip0
+Activation,LSTM,relu,adam,50,False,0.60416,0.5516449750789997,2006.5305724143982,LSTM_relu_adam_L50_clip0

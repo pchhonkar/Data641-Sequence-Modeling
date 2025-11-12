@@ -1,0 +1,15 @@
+{
+  "python_version": "3.10.19",
+  "platform": "macOS-15.6-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "ram_gb": 16.0,
+  "tensorflow_version": "2.16.2",
+  "tf_devices": [
+    "/physical_device:CPU:0",
+    "/physical_device:GPU:0"
+  ],
+  "env": {
+    "PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION": "python"
+  }
+}
