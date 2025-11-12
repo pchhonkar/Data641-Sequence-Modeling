@@ -23,26 +23,27 @@ All experiments were implemented in **TensorFlow 2 / Keras** and evaluated under
 
 ---
 
-### Repository Structure
+## 📂 Project Structure
 
+```text
 Data641-Assignment3/
 │
 ├── scripts/
-│ ├── preprocess.py
-│ ├── models.py
-│ ├── run_experiments.py
-│ ├── plot_results.py
-│ ├── plot_loss_curves.py
-│ └── hardware_report.py
+│   ├── preprocess.py
+│   ├── models.py
+│   ├── run_experiments.py
+│   ├── plot_results.py
+│   ├── plot_loss_curves.py
+│   └── hardware_report.py
 │
 ├── results/
-│ ├── metrics.csv
-│ ├── metrics.md
-│ ├── hardware.txt
-│ └── plots/
-│ ├── acc_f1_vs_seqlen.png
-│ ├── loss_best_model.png
-│ └── loss_worst_model.png
+│   ├── metrics.csv
+│   ├── metrics.md
+│   ├── hardware.txt
+│   └── plots/
+│       ├── acc_f1_vs_seqlen.png
+│       ├── loss_best_model.png
+│       └── loss_worst_model.png
 │
 └── README.md
 
